@@ -1,0 +1,150 @@
+# Reading C:/intelFPGA/19.1/modelsim_ase/tcl/vsim/pref.tcl
+# do DE0_CV_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying C:/intelFPGA/19.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/seven_segment_display.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:01 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/seven_segment_display.sv 
+# -- Compiling module seven_segment_display
+# 
+# Top level modules:
+# 	seven_segment_display
+# End time: 21:31:01 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Reg_file.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:01 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Reg_file.sv 
+# -- Compiling module Reg_file
+# 
+# Top level modules:
+# 	Reg_file
+# End time: 21:31:01 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Program_Rom.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:01 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Program_Rom.sv 
+# -- Compiling module Program_Rom
+# 
+# Top level modules:
+# 	Program_Rom
+# End time: 21:31:01 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/defines.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:01 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/defines.sv 
+# End time: 21:31:01 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/ALU.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:01 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/ALU.sv 
+# -- Compiling module ALU
+# 
+# Top level modules:
+# 	ALU
+# End time: 21:31:01 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DE0_CV.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:01 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DE0_CV.sv 
+# -- Compiling module DE0_CV
+# 
+# Top level modules:
+# 	DE0_CV
+# End time: 21:31:01 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/RAM.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:01 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/RAM.sv 
+# -- Compiling module RAM
+# 
+# Top level modules:
+# 	RAM
+# End time: 21:31:01 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/LSU.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:02 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/LSU.sv 
+# -- Compiling module LSU
+# 
+# Top level modules:
+# 	LSU
+# End time: 21:31:02 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/RISCV_Core.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:02 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/RISCV_Core.sv 
+# -- Compiling module RISCV_Core
+# 
+# Top level modules:
+# 	RISCV_Core
+# End time: 21:31:02 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Inst_Dec.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:02 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Inst_Dec.sv 
+# -- Compiling module Inst_Dec
+# 
+# Top level modules:
+# 	Inst_Dec
+# End time: 21:31:02 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/MUL.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:02 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/MUL.sv 
+# -- Compiling module MUL
+# 
+# Top level modules:
+# 	MUL
+# End time: 21:31:02 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design {D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DIV.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:03 on Dec 16,2024
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design" D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DIV.sv 
+# -- Compiling module DIV
+# 
+# Top level modules:
+# 	DIV
+# End time: 21:31:03 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+do compile.do
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:07 on Dec 16,2024
+# vlog -reportprogress 300 ../tb/testbench.sv 
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+# End time: 21:31:07 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 21:31:07 on Dec 16,2024
+# vlog -reportprogress 300 ../../design/RISCV_Core.sv 
+# -- Compiling module RISCV_Core
+# 
+# Top level modules:
+# 	RISCV_Core
+# End time: 21:31:07 on Dec 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do sim.do
+# .main_pane.structure.interior.cs.body.struct .main_pane.wave.interior.cs.body.pw.wf .main_pane.objects.interior.cs.body.tree

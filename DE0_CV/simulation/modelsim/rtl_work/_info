@@ -1,0 +1,316 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/cse_Verlog/RISCV_Forwarding/DE0_CV/simulation/modelsim
+vALU
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1734355861
+!i10b 1
+!s100 _OdzMG@h>ohC4kY8SUG3e2
+IEULOflV@J:k_J6Mk[zB?F2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+!s105 ALU_sv_unit
+S1
+R0
+Z4 w1734355306
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/ALU.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/ALU.sv
+L0 1
+Z5 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z6 !s108 1734355861.000000
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/ALU.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/ALU.sv|
+!i113 1
+Z7 o-sv -work work
+Z8 !s92 -sv -work work +incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design
+Z9 tCvgOpt 0
+n@a@l@u
+vDE0_CV
+R1
+R2
+!i10b 1
+!s100 BYhZjngJX6PNFIQifA@KR0
+IV[V`MdF^_cG0a^4M^=_F^1
+R3
+!s105 DE0_CV_sv_unit
+S1
+R0
+R4
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DE0_CV.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DE0_CV.sv
+L0 6
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DE0_CV.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DE0_CV.sv|
+!i113 1
+R7
+R8
+R9
+n@d@e0_@c@v
+vDIV
+R1
+!s110 1734355863
+!i10b 1
+!s100 hH1Ii2;RBWjgCIZ0b[][S1
+IfckfM5d@;LBI2FAEQDGd?0
+R3
+!s105 DIV_sv_unit
+S1
+R0
+R4
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DIV.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DIV.sv
+L0 6
+R5
+r1
+!s85 0
+31
+!s108 1734355863.000000
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DIV.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/DIV.sv|
+!i113 1
+R7
+R8
+R9
+n@d@i@v
+vInst_Dec
+R1
+Z10 !s110 1734355862
+!i10b 1
+!s100 dBKh98R3B1ol3j]D;0;cc1
+I`Q_e3i8zQ5?knSK>3DX:E0
+R3
+!s105 Inst_Dec_sv_unit
+S1
+R0
+R4
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Inst_Dec.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Inst_Dec.sv
+L0 10
+R5
+r1
+!s85 0
+31
+Z11 !s108 1734355862.000000
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Inst_Dec.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Inst_Dec.sv|
+!i113 1
+R7
+R8
+R9
+n@inst_@dec
+vLSU
+R1
+R10
+!i10b 1
+!s100 `4G20C]@:PMjDTjZRVXe=0
+ITj`AkB0Qg3_FaF_]l@D[D2
+R3
+!s105 LSU_sv_unit
+S1
+R0
+R4
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/LSU.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/LSU.sv
+L0 3
+R5
+r1
+!s85 0
+31
+R11
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/defines.sv|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/LSU.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/LSU.sv|
+!i113 1
+R7
+R8
+R9
+n@l@s@u
+vMUL
+R1
+R10
+!i10b 1
+!s100 z^l9FigA<XgPg:lVG34bR1
+Ib>D?GoYho]gcK0I:dJlBz1
+R3
+!s105 MUL_sv_unit
+S1
+R0
+R4
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/MUL.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/MUL.sv
+L0 6
+R5
+r1
+!s85 0
+31
+R11
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/MUL.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/MUL.sv|
+!i113 1
+R7
+R8
+R9
+n@m@u@l
+vProgram_Rom
+R1
+R2
+!i10b 1
+!s100 dO5N[W=AlK2NSlifkeWeY0
+ICk<B6Sa:ANi@M>DRR<2d<2
+R3
+!s105 Program_Rom_sv_unit
+S1
+R0
+w1734355546
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Program_Rom.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Program_Rom.sv
+L0 2
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Program_Rom.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Program_Rom.sv|
+!i113 1
+R7
+R8
+R9
+n@program_@rom
+vRAM
+R1
+R2
+!i10b 1
+!s100 X62kg4lZ6gz[`j:0L9IIB3
+Iz[W@9c7:dBEj5CXniJQGX1
+R3
+!s105 RAM_sv_unit
+S1
+R0
+R4
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/RAM.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/RAM.sv
+L0 3
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/defines.sv|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/RAM.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/RAM.sv|
+!i113 1
+R7
+R8
+R9
+n@r@a@m
+vReg_file
+R1
+R2
+!i10b 1
+!s100 K9zUbVk]3P3V[Y1VS0k_S2
+IeL334Qa:i24ZWJA=;7?@`2
+R3
+!s105 Reg_file_sv_unit
+S1
+R0
+R4
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Reg_file.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Reg_file.sv
+L0 3
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Reg_file.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/Reg_file.sv|
+!i113 1
+R7
+R8
+R9
+n@reg_file
+vRISCV_Core
+R1
+Z12 !s110 1734355867
+!i10b 1
+!s100 8QJSAj>Nc8B1Wb`cdfkFA2
+IAn=GhSJNBhZe_Ubz2`G3d3
+R3
+!s105 RISCV_Core_sv_unit
+S1
+R0
+Z13 w1734355307
+8../../design/RISCV_Core.sv
+F../../design/RISCV_Core.sv
+L0 4
+R5
+r1
+!s85 0
+31
+Z14 !s108 1734355867.000000
+!s107 ..\..\design\defines.sv|../../design/RISCV_Core.sv|
+!s90 -reportprogress|300|../../design/RISCV_Core.sv|
+!i113 1
+R9
+n@r@i@s@c@v_@core
+vseven_segment_display
+R1
+R2
+!i10b 1
+!s100 G[aN6E^Kd?g>G=Lh_LOY71
+I7VdZIUK:4EzYzDlcOPP[h0
+R3
+!s105 seven_segment_display_sv_unit
+S1
+R0
+R13
+8D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/seven_segment_display.sv
+FD:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/seven_segment_display.sv
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/seven_segment_display.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design|D:/cse_Verlog/RISCV_Forwarding/DE0_CV/design/seven_segment_display.sv|
+!i113 1
+R7
+R8
+R9
+vtestbench
+R1
+R12
+!i10b 1
+!s100 AB2[F5?FC1a_oKOf9HP^a3
+IP1SF2G?8PK]nEVSiz_Fg71
+R3
+!s105 testbench_sv_unit
+S1
+R0
+w1734355846
+8../tb/testbench.sv
+F../tb/testbench.sv
+L0 3
+R5
+r1
+!s85 0
+31
+R14
+!s107 ../tb/testbench.sv|
+!s90 -reportprogress|300|../tb/testbench.sv|
+!i113 1
+R9
